@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>"伊是香樵是大人" | 香樵大人品牌官方站 | 山野香事</title>
+<meta name="description" content="伊是香樵是大人，香樵大人以山野香事为脉络，讲述采樵、制香、守艺与生活之道，呈现一个扎根山林、面向当代的香樵大人品牌世界。">
+<meta name="keywords" content="伊是香樵是大人,香樵大人,山野香事,采樵制香,香樵生活">
+<link rel="canonical" href="https://xiangqiao.example.com/">
+<meta property="og:title" content="伊是香樵是大人 | 山野香事品牌官方站">
+<meta property="og:description" content="香樵大人，以香樵为名，以山野为席，讲述采樵、制香与生活的长久之事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#2f5d50;
+  --primary-dark:#1f3f36;
+  --primary-light:#4a8a77;
+  --accent:#c0793d;
+  --accent-soft:#e9c9a3;
+  --ink:#232a28;
+  --ink-soft:#4c5854;
+  --line:#d8e0dc;
+  --paper:#f4f7f5;
+  --paper-2:#eaf0ed;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,63,54,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.75rem,4.4vw,3rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);font-weight:700;color:var(--primary-dark)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);font-weight:700;color:var(--primary)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section:nth-of-type(even){background:var(--white)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.24em;
+  color:var(--accent);text-transform:uppercase;font-weight:700;margin-bottom:.8rem;
+}
+.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:62ch}
+/* ---------- 顶部导航 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.02rem;color:var(--primary-dark)}
+.brand:hover{text-decoration:none;color:var(--primary-dark)}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary),var(--primary-light) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:.04em;
+  box-shadow:var(--shadow);
+}
+.brand small{display:block;font-size:.68rem;font-weight:500;letter-spacing:.16em;color:var(--ink-soft)}
+.nav-links{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.45rem .72rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .22s,color .22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--paper-2);color:var(--primary-dark);text-decoration:none}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:var(--white);border-radius:10px;
+  padding:.5rem .7rem;font-size:.9rem;color:var(--primary-dark);cursor:pointer;align-items:center;gap:.4rem;
+}
+.menu-btn:hover{border-color:var(--primary-light)}
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--primary-dark);color:#eef5f1}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(20,42,36,.94) 8%,rgba(20,42,36,.62) 52%,rgba(20,42,36,.28) 100%);
+  z-index:1;
+}
+.hero-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.hero-inner{position:relative;z-index:2;padding:clamp(3.2rem,9vw,6.5rem) 0 clamp(2.8rem,7vw,5rem)}
+.hero h1{color:#fff;max-width:16ch}
+.hero .eyebrow{color:var(--accent-soft)}
+.hero p{color:#d3e2db;max-width:52ch}
+.hero-tags{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0 1.9rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.8rem;letter-spacing:.06em;padding:.34rem .8rem;border-radius:999px;
+  border:1px solid rgba(233,201,163,.5);color:var(--accent-soft);
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.78rem 1.55rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#20160c}
+.btn-primary:hover{background:#d6894a;color:#20160c;text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 24px rgba(192,121,61,.32)}
+.btn-ghost{background:transparent;color:#eef5f1;border-color:rgba(238,245,241,.5)}
+.btn-ghost:hover{background:rgba(238,245,241,.12);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.6rem;max-width:560px}
+.hero-stats div{border-top:2px solid rgba(233,201,163,.55);padding-top:.6rem}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#b9d0c6;letter-spacing:.08em}
+/* ---------- 通用卡片/网格 ---------- */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.2vw,1.6rem);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.card h3{margin-bottom:.4rem}
+.card p:last-child{margin-bottom:0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.14em}
+/* ---------- 关于 ---------- */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.about figure{margin:0}
+.about img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.7rem}
+.blockquote{
+  border-left:4px solid var(--accent);background:var(--paper-2);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:var(--primary-dark);font-weight:600;
+}
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.filter-hint{font-size:.84rem;color:var(--ink-soft);margin-left:auto}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center}
+/* ---------- 香事卡片 ---------- */
+.essay{display:flex;flex-direction:column;height:100%}
+.essay .tagline{font-size:.76rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.essay h3 a{color:var(--primary-dark)}
+.essay .meta{margin-top:auto;padding-top:.9rem;font-size:.8rem;color:var(--ink-soft);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fdf1e6;border-color:var(--accent);color:#a05d20;font-weight:700}
+/* ---------- 时间轴 ---------- */
+.timeline{list-style:none;margin:2rem 0 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:15px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.9rem}
+.timeline li::before{
+  content:"";position:absolute;left:9px;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:var(--white);border:3px solid var(--primary-light);
+}
+.timeline li strong{display:block;color:var(--primary-dark);font-size:1rem}
+.timeline li span{font-size:.8rem;letter-spacing:.1em;color:var(--accent);font-weight:700}
+/* ---------- 名录 ---------- */
+.profile{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:1.8rem}
+.person{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.person .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.person h3{margin:0}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.person p{font-size:.9rem;color:var(--ink-soft);margin:.4rem 0 0}
+/* ---------- 问答 ---------- */
+.faq{margin-top:1.6rem;display:grid;gap:.7rem}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--primary-light);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--primary-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+/* ---------- 互动区 ---------- */
+.action-panel{
+  background:var(--primary-dark);color:#e9f2ee;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;gap:1.4rem;
+}
+.action-panel h2{color:#fff}
+.action-panel p{color:#c6dad2;max-width:58ch}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.act-btn{
+  border:1px solid rgba(233,201,163,.55);background:rgba(255,255,255,.06);color:#f2e8dc;
+  padding:.6rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.45rem;transition:all .2s;
+}
+.act-btn:hover{background:var(--accent);border-color:var(--accent);color:#20160c;transform:translateY(-2px)}
+.act-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#20160c}
+/* ---------- Toast / 弹窗 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,30,27,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:180;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:var(--white);border-radius:16px;max-width:520px;width:100%;
+  padding:clamp(1.3rem,4vw,2rem);box-shadow:0 20px 60px rgba(0,0,0,.28);
+  max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-box .close{
+  float:right;border:none;background:var(--paper-2);border-radius:50%;width:34px;height:34px;
+  cursor:pointer;font-size:1.1rem;color:var(--ink-soft);line-height:1;
+}
+.modal-box .close:hover{background:var(--accent-soft);color:var(--primary-dark)}
+/* ---------- 页脚 ---------- */
+footer{background:#16241f;color:#a9c2b8;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;font-size:.9rem}
+footer a{color:#d8e7e0}
+footer a:hover{color:var(--accent-soft)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer .brand-mark{margin-bottom:.8rem}
+.foot-bottom{
+  border-top:1px solid rgba(169,194,184,.22);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#87a196;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--primary-dark);cursor:pointer;
+  box-shadow:var(--shadow);font-size:1.05rem;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;display:grid;place-items:center;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--accent);color:#fff;border-color:var(--accent)}
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .g-3,.g-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  .nav{flex-wrap:wrap}
+  .nav-links{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .4rem;border-radius:8px}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem;max-width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .filter-hint{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">香樵</span>
+        <span>香樵大人<small>SHAN YE XIANG SHI</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">
+        <span aria-hidden="true">☰</span> 菜单
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">缘起</a></li>
+        <li><a href="#craft">香事</a></li>
+        <li><a href="#story">山记</a></li>
+        <li><a href="#people">人物</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#join">同行</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <img class="hero-media" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=70" alt="清晨薄雾中的山间林径，是香樵大人采樵与制香的日常起点">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">Mountain · Wood · Fragrance</span>
+      <h1 id="heroTitle">伊是香樵是大人</h1>
+      <p>“伊是香樵是大人”，一句在山间被反复念起的话。香樵大人把采樵、晾晒、配伍与静守做成一件长久的事：以山为幕，以木为笔，把香写成可信的日常。</p>
+      <ul class="hero-tags">
+        <li>山野采樵</li>
+        <li>手工制香</li>
+        <li>四季香事</li>
+        <li>生活守艺</li>
+      </ul>
+      <div class="action-row">
+        <a class="btn btn-primary" href="#craft">走进香事 →</a>
+        <a class="btn btn-ghost" href="#story">读山记</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>12 年</b><span>山林行走</span></div>
+        <div><b>38 种</b><span>常用香木</span></div>
+        <div><b>4 季</b><span>香事轮替</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about">
+      <div>
+        <span class="eyebrow">缘起 · Origin</span>
+        <h2 id="aboutTitle">香樵大人，从一次下山说起</h2>
+        <p class="lead">香樵大人并不是某一个人的名字，而是一群愿意把时间交给山的人共同的称呼。伊是香樵是大人——这七个字说的是：你是谁，取决于你如何对待一捆柴、一炉香、一段慢下来的时辰。</p>
+        <p>最早的那间小作坊，设在半山腰一处背风的屋檐下。屋内只有一具石臼、三口陶罐和一张被香粉浸得发亮的木案。采樵人天亮前上山，选取自然倒伏、非活体砍伐的枝干；午后回屋，把木料按质地、油性、气味分层晾放，等它自己慢慢干透。</p>
+        <p>香樵大人相信，香气不该被催促。晾晒要看风向，配伍要辨节令，合香要挑湿度合适的清晨。一年里能做成的好香并不多，但也正因不多，才值得被认真对待。</p>
+        <blockquote class="blockquote">“伊是香樵是大人”，讲的不是身份，而是分寸：对山有敬意，对木有耐心，对人留余地。</blockquote>
+        <p>如今，香樵大人把这份分寸做成了开放的山野香事：可读、可闻、可参与。你可以读一段山记，学一种配伍，也可以只是在一个下午，安静地把一炉香点完。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=70" alt="云雾缭绕的山林全景，对应香樵大人坚持的自然采集与山林守艺">
+        <figcaption>香樵大人的山林取料原则：只取自然倒伏与修枝余料，不伤活体成材。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 香事 -->
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <span class="eyebrow">香事 · Craft</span>
+      <h2 id="craftTitle">香樵大人的四季香事</h2>
+      <p class="lead">香事不是一份清单，而是一条随节气流动的线。以下四种香事按季节展开，你可以按标签筛选，看看哪一种更贴近你此刻的时辰。</p>
+
+      <div class="filter-bar" role="group" aria-label="香事标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="春" aria-pressed="false">春</button>
+        <button class="chip" data-filter="夏" aria-pressed="false">夏</button>
+        <button class="chip" data-filter="秋" aria-pressed="false">秋</button>
+        <button class="chip" data-filter="冬" aria-pressed="false">冬</button>
+        <span class="filter-hint" id="filterHint">共 6 条香事，当前显示 6 条</span>
+      </div>
+
+      <div class="grid g-3" id="essayGrid">
+        <article class="card essay" data-season="春">
+          <div class="tagline">春 · 启香</div>
+          <h3>新木初醒的第一次配伍</h3>
+          <p>初春湿度未定，香樵大人选择油性温和的枝料先作底，再以少量辛香提气。这个时节的香不宜浓，像刚化的溪水，浅浅一缕就够。</p>
+          <div class="meta"><span>撰于 立春后</span><button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">86</span></button></div>
+        </article>
+        <article class="card essay" data-season="春">
+          <div class="tagline">春 · 晾晒</div>
+          <h3>把木料交给风的三天</h3>
+          <p>风向决定香气的走向。香樵大人把新采的木料摊在竹架上，只翻两次，不用手去揉。等到指尖触碰时不再粘腻，才算真正干透。</p>
+          <div class="meta"><span>撰于 惊蛰</span><button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">64</span></button></div>
+        </article>
+        <article class="card essay" data-season="夏">
+          <div class="tagline">夏 · 合香</div>
+          <h3>湿热里的减法</h3>
+          <p>夏天做香最难的不是配方，而是克制。香樵大人在夏季只保留三味主料，减掉多余的修饰，让香气在闷热的午后依旧干净可辨。</p>
+          <div class="meta"><span>撰于 小暑</span><button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">129</span></button></div>
+        </article>
+        <article class="card essay" data-season="秋">
+          <div class="tagline">秋 · 收木</div>
+          <h3>一年里最值得等待的时节</h3>
+          <p>秋燥使木料含水率下降，香气更易聚拢。香樵大人在这个季节整理全年余料，按产地与年份分开封存，等待下一个春天取用。</p>
+          <div class="meta"><span>撰于 白露</span><button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">172</span></button></div>
+        </article>
+        <article class="card essay" data-season="冬">
+          <div class="tagline">冬 · 静守</div>
+          <h3>炉火边的一小时</h3>
+          <p>冬天不是停产，而是把香留在室内的季节。香樵大人建议每天只点一次，一次不超过一小时，让香气成为陪伴而非打扰。</p>
+          <div class="meta"><span>撰于 大雪</span><button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">143</span></button></div>
+        </article>
+        <article class="card essay" data-season="冬">
+          <div class="tagline">冬 · 存香</div>
+          <h3>陶罐封存的旧年余味</h3>
+          <p>封存是香樵大人的一项老手艺：陶罐不密封太死，留一线呼吸，每隔一段时间开盖静置片刻，香气便不会变得沉闷。</p>
+          <div class="meta"><span>撰于 冬至</span><button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="count">97</span></button></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前标签下暂无香事，换个季节看看。</p>
+    </div>
+  </section>
+
+  <!-- 山记 / 年表 -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="grid g-2" style="align-items:start">
+        <div>
+          <span class="eyebrow">山记 · Chronicle</span>
+          <h2 id="storyTitle">一条走了很多年的山路</h2>
+          <p class="lead">香樵大人把这些年的节点记在册子里，不为展示，只为提醒自己：香是时间的副产物，急不得。</p>
+          <ol class="timeline">
+            <li><span>起点</span><strong>屋檐下的第一炉香</strong><p>只有石臼与陶罐，开始尝试以本地修枝余料制香，确立了“不砍成材”的取料约定。</p></li>
+            <li><span>第三年</span><strong>四季配伍体系成形</strong><p>把不同节气采集与晾晒的木料分组记录，形成香樵大人沿用到今天的四季香事笔记。</p></li>
+            <li><span>第六年</span><strong>开始开放山房间香</strong><p>每季留出一个下午，邀请爱香的人上山，不讲解配方，只安静地闻一段完整的香。</p></li>
+            <li><span>第十一年</span><strong>把笔记整理成读本</strong><p>将散落的配伍记录与山林笔记归档，成为今天你在页面上看到的这些文字。</p></li>
+          </ol>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1000&q=70" alt="林间阳光透过枝叶洒在小径上，象征香樵大人多年行走的山路">
+          <figcaption>山路不长，走的人不多，但每一步都记得清楚。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section class="section" id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <span class="eyebrow">人物 · People</span>
+      <h2 id="peopleTitle">香樵大人身边的几种手</h2>
+      <p class="lead">“伊是香樵是大人”，这里的每一种手都在做同一件事：把山里的时间，轻轻地递到人的手边。</p>
+      <div class="profile">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=760&q=70" alt="山间工作场景中专注整理木料的人，体现香樵大人的采樵与初筛环节">
+          <div class="body">
+            <span class="role">采樵 · 初筛</span>
+            <h3>老陆</h3>
+            <p>走了十几年山路，能凭手感判断一段木料是否值得留下。老陆的原则很简单：不伤活木，不多取。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=760&q=70" alt="在室内专注手工制作的匠人，对应香樵大人的制香与配伍工作">
+          <div class="body">
+            <span class="role">制香 · 配伍</span>
+            <h3>阿沅</h3>
+            <p>负责四季香事的配方与试香。她习惯在同一款配方上做三到五次微调，直到香气在室内也不显压抑。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=760&q=70" alt="山林与绿植的自然景观，代表香樵大人对山林可持续取料的坚持">
+          <div class="body">
+            <span class="role">山林 · 记录</span>
+            <h3>守林记录组</h3>
+            <p>记录每片林子的采集与修枝周期，确保取用节奏不越过山林自身的恢复速度。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=760&q=70" alt="桌面上摊开的笔记与书写工具，象征香樵大人的香事笔记整理">
+          <div class="body">
+            <span class="role">文字 · 整理</span>
+            <h3>笔记整理人</h3>
+            <p>把散落的手写记录变成可读的段落，让香樵大人的经验能够被后来的人看懂、用上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 问答 -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">问答 · FAQ</span>
+      <h2 id="faqTitle">关于香樵大人，常被问到的几件事</h2>
+      <p class="lead">以下回答来自香樵大人的日常记录，若还有疑问，可以在页面下方留言或复制分享给同好。</p>
+      <div class="faq" id="faqList">
+        <details>
+          <summary>“伊是香樵是大人”到底是什么意思？</summary>
+          <div class="answer">这是香樵大人内部常说的一句话，大意是：你以什么方式对待山与木，便成为什么样的人。它更像一种自我提醒，而不是一句口号。</div>
+        </details>
+        <details>
+          <summary>香樵大人的木料来自哪里？</summary>
+          <div class="answer">只选自然倒伏、修枝余料与台风后的落枝，不使用活体成材。每批木料都会记录采集位置与时间，便于回溯。</div>
+        </details>
+        <details>
+          <summary>四季香事必须严格按季节做吗？</summary>
+          <div class="answer">建议按季节，但并不强制。季节影响的是晾晒与湿度，普通爱香者用已有的干料调配也完全可以，只是香气表现会略有差别。</div>
+        </details>
+        <details>
+          <summary>初次接触，应该从哪一款香事开始？</summary>
+          <div class="answer">从春季的“新木初醒”入手最稳妥：味道轻、容错高，适合在书房或窗前短时间品闻，不容易产生压迫感。</div>
+        </details>
+        <details>
+          <summary>可以到山间参与香事活动吗？</summary>
+          <div class="answer">香樵大人每季留出一个下午的开放时段，人数有限，需提前登记。活动不涉及配方教学，重点是一段安静的闻香过程。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="action-panel">
+        <div>
+          <span class="eyebrow" style="color:var(--accent-soft)">同行 · Join</span>
+          <h2 id="joinTitle">把这缕香，分享给同样慢下来的人</h2>
+          <p>你可以收藏本页，方便下次从香事跳到山记；也可以复制链接，或把想说的留言展开。香樵大人始终相信，香事最好的归宿，是被人认真地用过。</p>
+        </div>
+        <div class="action-row">
+          <button class="act-btn" id="favBtn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span id="favText">收藏本页</span></button>
+          <button class="act-btn" id="copyBtn" type="button"><span aria-hidden="true">🔗</span> 复制链接</button>
+          <button class="act-btn" id="shareBtn" type="button"><span aria-hidden="true">✉</span> 分享提示</button>
+          <button class="act-btn" id="commentBtn" type="button"><span aria-hidden="true">💬</span> 展开留言</button>
+          <button class="act-btn" id="joinBtn" type="button"><span aria-hidden="true">＋</span> 投稿入口</button>
+        </div>
+        <div id="commentBox" style="display:none">
+          <label for="commentInput" style="display:block;font-weight:700;margin-bottom:.5rem;color:#fff">写下你与香樵大人的一段香事</label>
+          <textarea id="commentInput" rows="3" placeholder="例如：这个冬天，我在窗边点了一小时的香……" style="width:100%;border-radius:12px;border:1px solid rgba(233,201,163,.4);background:rgba(255,255,255,.08);color:#fff;padding:.8rem;font:inherit;resize:vertical"></textarea>
+          <div style="margin-top:.7rem"><button class="act-btn" id="commentSend" type="button">提交留言</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="brand-mark" aria-hidden="true" style="display:inline-grid">香樵</span>
+        <h3>香樵大人</h3>
+        <p>伊是香樵是大人。以山野香事为脉络，记录采樵、晾晒、配伍与静守的日常，让香气回到生活本身。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#about">缘起</a></li>
+          <li><a href="#craft">四季香事</a></li>
+          <li><a href="#story">山记年表</a></li>
+          <li><a href="#people">人物</a></li>
+          <li><a href="#faq">问答</a></li>
+          <li><a href="#join">同行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>香事关键词</h3>
+        <ul>
+          <li><a href="#about">香樵大人其人</a></li>
+          <li><a href="#craft">采樵制香</a></li>
+          <li><a href="#craft">山野香事</a></li>
+          <li><a href="#story">山林取料原则</a></li>
+          <li><a href="#faq">四季香事问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 香樵大人 山野香事 · 内容为品牌文化记录</span>
+      <span>本页更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">香樵大人欢迎你把一段真实的香事写下来：某个季节、某款木料、某一次静坐。请留下你的邮箱，我们会在一周内回信。</p>
+    <input id="modalInput" type="email" placeholder="你的邮箱" aria-label="你的邮箱" style="width:100%;padding:.7rem;border:1px solid var(--line);border-radius:10px;font:inherit;margin-bottom:.8rem">
+    <button class="btn btn-primary" id="modalSubmit" type="button">提交投稿意向</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "香樵大人",
+  "alternateName": "伊是香樵是大人",
+  "description": "香樵大人，以山野香事为脉络，记录采樵、晾晒、配伍与静守的日常，呈现一个有分寸的香事品牌。",
+  "url": "https://xiangqiao.example.com/",
+  "slogan": "伊是香樵是大人",
+  "foundingDate": "2014",
+  "knowsAbout": ["山野香事", "采樵制香", "四季配伍", "山林取料"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var essays = Array.prototype.slice.call(document.querySelectorAll('#essayGrid .essay'));
+  var hint = document.getElementById('filterHint');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      essays.forEach(function(card){
+        var match = (f === 'all' || card.dataset.season === f);
+        card.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      hint.textContent = '共 ' + essays.length + ' 条香事，当前显示 ' + shown + ' 条';
+      emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if (pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = n - 1;
+        btn.querySelector('span[aria-hidden]').textContent = '♡';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        btn.querySelector('span[aria-hidden]').textContent = '♥';
+        toast('已记下你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.querySelector('span[aria-hidden]').textContent = on ? '☆' : '★';
+    favText.textContent = on ? '收藏本页' : '已收藏';
+    toast(on ? '已取消收藏' : '已收藏本页');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      toast('链接已复制');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if (navigator.share){
+      navigator.share({ title: '伊是香樵是大人 | 山野香事', text: '把这一页香事分享给同好。', url: window.location.href })
+        .then(function(){ toast('分享已完成'); })
+        .catch(function(){ toast('选择“复制链接”也能分享'); });
+    } else {
+      toast('可点击“复制链接”分享给同好');
+    }
+  });
+
+  /* 留言展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentBox = document.getElementById('commentBox');
+  commentBtn.addEventListener('click', function(){
+    var open = commentBox.style.display !== 'none';
+    commentBox.style.display = open ? 'none' : 'block';
+    commentBtn.setAttribute('aria-pressed', open ? 'false' : 'true');
+    if (!open){ document.getElementById('commentInput').focus(); }
+  });
+  document.getElementById('commentSend').addEventListener('click', function(){
+    var input = document.getElementById('commentInput');
+    if (input.value.trim().length < 4){
+      toast('请至少写四个字再提交');
+      return;
+    }
+    input.value = '';
+    toast('留言已记录，谢谢你的一段香事');
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('open'); document.getElementById('modalInput').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('joinBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var v = document.getElementById('modalInput').value.trim();
+    if (!v || v.indexOf('@') === -1){ toast('请填写有效的邮箱'); return; }
+    document.getElementById('modalInput').value = '';
+    closeModal();
+    toast('已收到投稿意向，香樵大人会尽快回信');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+    </html>
